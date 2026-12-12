@@ -1,5 +1,16 @@
 [
     {
+        "id": 39250639,
+        "date": "2026-12-11",
+        "time": "14:09:06",
+        "title": "B 3.2 - Gebäudebrand / Außerorts",
+        "address": "Nockenbühl, Oberharmersbach",
+        "group": [
+            99789,
+            99790
+        ]
+    },
+    {
         "id": 39188059,
         "date": "2026-12-08",
         "time": "08:34:01",
